@@ -79,6 +79,59 @@ body{overflow-x:hidden}
 .wordline strong.out{opacity:0;transform:translateY(7px)}
 @media(max-width:700px){.trust-grid{grid-template-columns:1fr}.trust{padding:45px 0}.hero-grid{animation-duration:.65s}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none;filter:none}}
+
+/* Automatically match the visitor's operating-system appearance preference. */
+@media(prefers-color-scheme:dark){
+ :root{color-scheme:dark;--bg:#111316;--panel:#1b1e22;--ink:#f2f0ed;--muted:#b8b5b1;--line:#ffffff20}
+ body{background:#111316;color:#f2f0ed}
+ header{background:#17191dec;border-color:#ffffff20}
+ .top{background:#090a0c;border-color:#ffffff20;color:#e3dfda}
+ .top small,.brand small{color:#b9b4af}
+ .links a{color:#d2ceca}.links a:hover{color:#e5a0a2}
+ .d{background:#202226;color:#e5a0a2;border-color:#d28b8d}
+ .hero{background:radial-gradient(ellipse at 80% 40%,#74484b38,transparent 34%),linear-gradient(115deg,#111316,#1c2024 65%,#292326)}
+ .hero:before{background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px)}
+ .hero h1 em,.eyebrow,.card small,.statement small{color:#e5a0a2}
+ .eyebrow:before,.subline:before{background:#c77e81}
+ .lead{color:#d0cbc6}.subline{color:#b2aca7}
+ .halo{border-color:#d28b8d55;box-shadow:0 0 0 35px #d28b8d0c,0 0 0 75px #ffffff06}
+ .halo:before{border-color:#ffffff50}.halo:after{border-color:#d28b8d55}
+ .core{background:radial-gradient(circle at 35% 25%,#555052,#252326 68%,#151619);border-color:#d28b8d80;box-shadow:inset 0 0 45px #ffffff0d,0 15px 55px #00000055}
+ .core:before{color:#f0d5d0;text-shadow:0 0 25px #d28b8d44}.core:after{color:#e5b4b2}
+ .ring{border-color:#d28b8d55}.ring.r2{border-color:#ffffff40}
+ .dot{background:#e5a0a2;box-shadow:0 0 14px #e5a0a2}
+ .art-label{background:#202226ed;border-color:#ffffff30;box-shadow:0 12px 35px #00000040}
+ .art-label small{color:#e5a0a2}
+ .band{background:#1a1c20;border-color:#ffffff20}
+ .banditem span:last-child{color:#c1bcb7}.ico{border-color:#d28b8d80;color:#e5a0a2}
+ .muted,.step p{color:#b8b5b1}.mentor,.statement span,.step small,.contactlink i{color:#e5a0a2}
+ .statement{background:linear-gradient(145deg,#292528,#191a1d);border-color:#ffffff25}
+ .statement:before{border-color:#d28b8d55;box-shadow:0 0 0 40px #d28b8d0c,0 0 0 80px #ffffff06}
+ .statement:after{color:#ffffff0c}
+ .focus{background:linear-gradient(#1a1c20,#121417);border-color:#ffffff20}
+ .card{background:linear-gradient(145deg,#25272b,#1b1d21);border-color:#ffffff25;box-shadow:0 8px 25px #00000020}
+ .card:hover{border-color:#d28b8d;box-shadow:0 15px 35px #00000040}
+ .card .symbol{border-color:#d28b8d80;color:#e5a0a2}.card p{color:#c3bfba}
+ .step{border-color:#ffffff25}
+ .contactbox{background:linear-gradient(115deg,#30272a,#1d1d21);border-color:#ffffff25}
+ .contactbox:after{border-color:#d28b8d55;box-shadow:0 0 0 40px #d28b8d0c,0 0 0 80px #ffffff06}
+ .contactlink{background:#17191d;border-color:#ffffff30}
+ .contactlink:hover{border-color:#e5a0a2}
+ .contactlink small{color:#bcb6b1}
+ .trust{background:#17191d;border-color:#ffffff20}
+ .trust-item{background:#202226;border-color:#ffffff25}
+ .trust-item small{color:#e5a0a2}.trust-item p{color:#c3bfba}
+ .wordline{color:#bcb6b1}.wordline strong{color:#e5a0a2}
+ footer{background:#090a0c;border-color:#c77e81}
+ .footbrand p{color:#c3bfba}.foothead{color:#e5a0a2}
+ .footlinks a{color:#ded9d4}.footlinks a:hover{color:#e5a0a2}
+ .footbottom{border-color:#ffffff25;color:#bcb6b1}
+ .maker{color:#ded9d4}.maker b{color:#fff}
+ .links.open{background:#17191d;border-color:#ffffff25}
+ .menu{color:#f2f0ed;border-color:#ffffff30}
+ .outline{border-color:#ffffff55;color:#f2f0ed;background:#ffffff0b}
+ .btn.outline{color:#f2f0ed}
+}
 </style></head><body>
 <div class="top"><div class="wrap"><a class="kimuli" href="#kimuli"><span class="k">K</span>KIMULI TECHNOLOGIES</a><small>AN INDEPENDENT MENTORSHIP PLATFORM</small></div></div>
 <header><nav class="wrap"><a class="brand" href="#home"><span class="d">D</span><span><b>DEFINITIVE DESTINY</b><small>MENTORSHIP & DEVELOPMENT</small></span></a><div class="links" id="links"><a href="#about">The mentor</a><a href="#focus">What we explore</a><a href="#method">Our approach</a><a href="#contact">Contact</a></div><a class="cta" href="#contact">Begin a conversation ↗</a><button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button></nav></header>
