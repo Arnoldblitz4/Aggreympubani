@@ -132,6 +132,15 @@ body{overflow-x:hidden}
  .outline{border-color:#ffffff55;color:#f2f0ed;background:#ffffff0b}
  .btn.outline{color:#f2f0ed}
 }
+
+/* High-contrast secondary actions in the light theme. */
+.btn.outline,.outline{border:1px solid #77716d;color:#292b2e;background:#fffefa;box-shadow:0 2px 8px #292b2e12}
+.btn.outline:hover,.outline:hover{border-color:#8f4d52;background:#f2e9e7;color:#713d42;box-shadow:0 7px 18px #292b2e18}
+.hero .btn.outline{font-weight:800}
+@media(prefers-color-scheme:dark){
+ .btn.outline,.outline{border:1px solid #ffffff70;color:#f7f3ef;background:#ffffff12;box-shadow:none}
+ .btn.outline:hover,.outline:hover{border-color:#e5a0a2;background:#ffffff1c;color:#fff}
+}
 </style></head><body>
 <div class="top"><div class="wrap"><a class="kimuli" href="#kimuli"><span class="k">K</span>KIMULI TECHNOLOGIES</a><small>AN INDEPENDENT MENTORSHIP PLATFORM</small></div></div>
 <header><nav class="wrap"><a class="brand" href="#home"><span class="d">D</span><span><b>DEFINITIVE DESTINY</b><small>MENTORSHIP & DEVELOPMENT</small></span></a><div class="links" id="links"><a href="#about">The mentor</a><a href="#focus">What we explore</a><a href="#method">Our approach</a><a href="#contact">Contact</a></div><a class="cta" href="#contact">Begin a conversation ↗</a><button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button></nav></header>
